@@ -65,16 +65,17 @@
 
 <br>
 
-### 3. RAG 기반 데이터시트 챗봇 (진행 중)
+### 3. RAG 기반 데이터시트 챗봇
 > 영문 하드웨어 데이터시트를 기반으로 한국어 답변과 출처 페이지를 반환하는 RAG 프로젝트
 
-- **Stack**: `Python`, `Gemini API`, `Pydantic` , `RAG`
-- **My Role**: AI 응답 엔진 설계, 프롬프트 작성, 구조화 출력 및 출처 검증 로직 구현
+- **Stack**: `Python`, `Gemini API`, `Pydantic` , `Chroma`
+- **My Role**: 임베딩·벡터 검색, 응답 엔진, 프롬프트 설계, 구조화 출력 및 출처 검증
 - **What I Did**
   - 검색 청크 기반 응답용 프롬프트 설계
   - Pydantic 기반 JSON 응답 스키마 구성
   - 출처 페이지 검증 및 예외 처리 로직 구현
-  - 단위 테스트용 입력 구조 정의 및 AI 모듈 독립 검증
+  - Gemini 임베딩·Chroma 검색 계층 구현
+  - 방 단위 검색·질의응답, 삭제 API 구현
 - **Repository**: [RAG_ChatBot](https://github.com/heon000/RAG_ChatBot)
 
 ---
